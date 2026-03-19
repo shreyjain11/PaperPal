@@ -1,0 +1,7 @@
+sentence-transformers
+faiss-cpu
+numpy
+schedule
+requests
+ollama
+beautifulsoup4
