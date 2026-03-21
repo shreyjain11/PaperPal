@@ -1,6 +1,6 @@
 # PaperPal
 
-A local macOS app that sends personalized ML/AI paper recommendations to your iMessage, learns your preferences with reinforcement learning, and gives you a full AI assistant — all running locally with zero API costs.
+A local macOS app that sends personalized ML/AI paper recommendations to your iMessage, learns your preferences with reinforcement learning, and gives you a full AI assistant.
 
 ## What It Does
 
